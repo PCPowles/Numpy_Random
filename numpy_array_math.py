@@ -80,7 +80,121 @@ b = np.array([10, 20, 30])
 print("=======  a+b  =========")
 print(a)
 print(b)
-print(a+b)
+print("=== + ===")
+print(a + b)
+print("=== * ===")
+print(a * b)
+
+
+
+
+# Arrays Are Not Lists
+# Python lists do not work like this. Multiplying a list by 2 repeats the list:
+
+
+mylist = [1,2,3]
+arr = np.array([1,2,3])
+
+print("==============================")
+print("==============================")
+
+print("python list * 2")
+print(mylist * 2)
+
+
+print("numpy array * 2")
+print(arr * 2)
+
+
+# Division
+# =============================
+
+arr = np.array([1,2,3,4])
+
+print("==============================")
+print("==============================")
+
+print("arr / 2")
+print(arr / 2)
+
+print("arr // 2")
+print(arr // 2)
+
+print("arr % 2")
+print(arr % 2)
+
+# Comparison Operators
+# Comparison operators also work on every element. 
+# They return an array of True and False values:
+
+
+
+arr = np.array([1,2,3,4])
+
+print("==============================")
+print("==============================")
+
+print("arr > 2")
+print(arr > 2)
+
+# print("mylist > 2")
+# print(mylist > 2)
+
+
+
+
+# Math Functions
+# NumPy also has functions that work on every element, like sqrt() for the square root:
+
+arr = np.array([1, 4, 9])
+
+print("==============================")
+print("==============================")
+print("np.sqrt(arr)")
+print(np.sqrt(arr))
+
+
+
+# ========================================================================
+# The Shapes Must Fit
+# Math between two arrays only works when their shapes fit together:
+
+
+a = np.array([1,2,3])
+b = np.array([1,2])
+
+# Error
+print(a + b)
+
+# numpy_array_math.py", line 167, in <module>
+#     print(a + b)
+#           ~~^~~
+# ValueError: operands could not be broadcast together with shapes (3,) (2,)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
